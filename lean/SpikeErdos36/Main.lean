@@ -27,13 +27,13 @@ theorem master_spike :
     As_list_len Bs_list_len Ss_list_len
     all_pairs_ok hsum_eq all_slices_ok
 
-/-- Exact value of the witness: `3306152288564460928516830687642179 / 8680871310362914941449423550414848`. -/
+/-- Exact value of the witness: `1653076142579663877578114896703145 / 4340435655181457470724711775207424`. -/
 noncomputable def spikeBound : ℝ :=
-  (3306152288564460928516830687642179 : ℝ) / 8680871310362914941449423550414848
+  (1653076142579663877578114896703145 : ℝ) / 4340435655181457470724711775207424
 
 /-- An 18-decimal number strictly above the exact value. -/
 noncomputable def spikeBoundDecimal : ℝ :=
-  (380854890063592361 : ℝ) / 1000000000000000000
+  (380854889671335288 : ℝ) / 1000000000000000000
 
 theorem erdos_36_upper_spike_all :
     ∃ f : ℝ → ℝ, IsValidWitness f ∧ ∀ x : ℝ, OverlapInt f x ≤ spikeBound := by

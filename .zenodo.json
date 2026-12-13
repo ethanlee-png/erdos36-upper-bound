@@ -1,8 +1,8 @@
 {
-  "title": "An upper bound C <= 0.380854890063592361 for the Erdős minimum overlap constant",
+  "title": "An upper bound C <= 0.380854889671335288 for the Erdős minimum overlap constant",
   "upload_type": "software",
   "creators": [{"name": "Ethan Nathaniel Lee"}],
-  "description": "<p>An explicit step function f on [-1,1] (13,696 equal cells, heights q_i/D with D = 2^50, integral exactly 1) whose maximum overlap with 1 - f is exactly 3306152288564460928516830687642179/8680871310362914941449423550414848 = 0.380854890063592360567855880698..., reached at the single grid shift k = +601. Hence the Erdős minimum overlap constant (C_1b on Tao's optimisation-constants table) is at most 0.380854890063592361.</p><p>Refines the 6,848-cell witness of Lucas (Luke) Ivers (Zenodo 10.5281/zenodo.25130509, v7, MIT), which refines QUANTÆGIS and Corollary Labs (both MIT). Same shape on a finer grid, not a new construction. Checked by two exact integer checkers included here (./check.sh). A Lean 4 proof is included (section 5); it is not registered with Palomar. Not refereed. Prepared with AI assistance (Claude, Anthropic); see README section 7.</p>",
+  "description": "<p>An explicit step function f on [-1,1] (13,696 equal cells, heights q_i/D with D = 2^50, integral exactly 1) whose maximum overlap with 1 - f is exactly 1653076142579663877578114896703145/4340435655181457470724711775207424 = 0.380854889671335287329634481300..., reached at the single grid shift k = -2558. Hence the Erdős minimum overlap constant (C_1b on Tao's optimisation-constants table) is at most 0.380854889671335288.</p><p>Refines the 6,848-cell witness of Lucas (Luke) Ivers (Zenodo 10.5281/zenodo.25130509, v7, MIT), which refines QUANTÆGIS and Corollary Labs (both MIT). Same shape on a finer grid, not a new construction. Checked by two exact integer checkers included here (./check.sh). A Lean 4 proof is included (section 5); it is not registered with Palomar. Not refereed. Prepared with AI assistance (Claude, Anthropic); see README section 8. Version 1.1.0 replaces the version 1.0.0 witness (C <= 0.380854890063592361) with a better one from the same method run longer.</p>",
   "license": "mit",
   "keywords": ["Erdős minimum overlap problem", "Erdős problem 36", "upper bound", "step function", "exact verification"],
   "related_identifiers": [
@@ -10,5 +10,5 @@
     {"identifier": "https://github.com/quantaegis-research/erdos-minimum-overlap/tree/97bf27abfaec021f64261efa9eeb62ecc5b39d09", "relation": "isDerivedFrom", "resource_type": "software"},
     {"identifier": "https://github.com/corollarylabs/erdos-minimum-overlap-c5/tree/a23da98", "relation": "isDerivedFrom", "resource_type": "software"}
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

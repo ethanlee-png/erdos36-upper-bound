@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this witness, please cite this deposit and the witnesses it refines."
 type: software
-title: "An upper bound C <= 0.380854890063592361 for the Erdős minimum overlap constant"
+title: "An upper bound C <= 0.380854889671335288 for the Erdős minimum overlap constant"
 authors:
   - name: "Ethan Nathaniel Lee"
-version: 1.0.0
+version: 1.1.0
 license: MIT
 references:
   - type: dataset
