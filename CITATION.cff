@@ -1,12 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this witness, please cite this deposit and the witnesses it refines."
 type: software
-title: "An upper bound C <= 0.380854889671335288 for the Erdős minimum overlap constant"
+title: "An upper bound C <= 0.380854886984288583 for the Erdős minimum overlap constant"
 authors:
   - name: "Ethan Nathaniel Lee"
-version: 1.1.0
+version: 1.2.0
 license: MIT
 references:
+  - type: dataset
+    title: "Erdős minimum overlap, an upper bound for C1b (54,784 cells)"
+    authors:
+      - name: "Andrew Barisser"
+    url: "https://gist.github.com/barisser/1191bb913ef9d715a1ca25bb0e6edbf1/700e541"
+    license: MIT
   - type: dataset
     title: "Erdős minimum overlap upper-bound witness, 6,848 cells (v7)"
     authors:
