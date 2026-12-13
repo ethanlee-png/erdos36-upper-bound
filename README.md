@@ -135,8 +135,7 @@ in Erdős's discrete problem (Haugland, arXiv:1609.08000).
 The optimisation code, the runs, the checkers and this text were produced with AI assistance (Claude,
 Anthropic), working inside the author's research system, under the author's direction.
 
-Author's review: pending. This line will be replaced, before the release, by the date on which the author
-read this text and personally ran `./check.sh`.
+Author's review: the author read this text and ran `./check.sh` on the author's own computer (Apple Silicon Mac) on 12 December 2026 at 9:01 PM PT: all three steps passed, ending `DONE: C <= 0.380854886984288583 re-checked.`
 
 ## 9. How to cite
 
