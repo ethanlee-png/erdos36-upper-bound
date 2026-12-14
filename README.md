@@ -46,11 +46,12 @@ decimal place).
 | 0.380854891578882760 | [Ivers2026b], best upper bound on Tao's table confirmed by an independent replay (no asterisk) | 4.5948 × 10⁻⁹ |
 | 0.380854886990941619 | [Barisser2026], on Tao's table (asterisked) | 6.8333 × 10⁻¹² |
 | 0.380854886984288583 | [Lee2026b], version 1.2.0 of this deposit, on Tao's table (asterisked; superseded) | 1.8024 × 10⁻¹³ |
+| 0.380854886984126670 | [Gu2026] by Alex Gu, on Tao's table (asterisked; pull request #813, merged 14 December 2026; refines version 1.2.0 of this deposit) | 1.8325 × 10⁻¹⁴ |
 | 0.380854886984272171 | reflection mix of version 1.2.0 by kantrarian (comment on pull request #754; not a table row), the parent of this witness | 1.6383 × 10⁻¹³ |
 | 0.380854889671335288 | version 1.1.0 of this deposit (superseded) | 2.6872 × 10⁻⁹ |
 | 0.380854890063592361 | version 1.0.0 of this deposit (superseded) | 3.0795 × 10⁻⁹ |
 
-Table rows as merged on main of teorth/optimizationproblems at commit `5bf13b6b` (14 December 2026). In absolute terms every difference here is tiny, and the last step is the smallest: the example keeps the shape and the grid of the example it starts from and moves its heights slightly. It is a refinement, not a new construction or a new idea.
+Table rows as on main of teorth/optimizationproblems at commit `99462d9d` (14 December 2026); we replayed the [Gu2026] witness exactly with `verify.py`. In absolute terms every difference here is tiny, and the last step is the smallest: the example keeps the shape and the grid of the example it starts from and moves its heights slightly. It is a refinement, not a new construction or a new idea.
 
 ## 3. Method and credit
 
@@ -133,7 +134,7 @@ in Erdős's discrete problem (Haugland, arXiv:1609.08000).
 - Both checkers were written with the same AI assistance and have not been reviewed by an outside person.
   Each is short and reads the definition directly; anyone can replay the witness with their own code.
 - The improvement is very small (1.6383 × 10⁻¹³ below the parent, about 4.3 × 10⁻¹³ of the value) and comes from refining a public example.
-- Section 2 compares with every upper bound we found on Tao's table, and in its open pull requests (through #812) on
+- Section 2 compares with every upper bound we found on Tao's table, and in its open pull requests (through #814) on
   14 December 2026, plus the reflection mix posted in a comment on #754. We claim nothing beyond that comparison.
 
 ## 8. Use of AI
