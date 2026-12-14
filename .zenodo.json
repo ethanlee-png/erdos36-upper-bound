@@ -1,15 +1,51 @@
 {
-  "title": "An upper bound C <= 0.380854886984288583 for the Erdős minimum overlap constant",
+  "title": "An upper bound C <= 0.380854886984108345 for the Erdős minimum overlap constant",
   "upload_type": "software",
-  "creators": [{"name": "Ethan Nathaniel Lee"}],
-  "description": "<p>An explicit step function f on [-1,1] (54,784 equal cells, heights q_i/D with D = 2^50, integral exactly 1) whose maximum overlap with 1 - f is exactly 1653076130916710554056784023070321/4340435655181457470724711775207424 = 0.380854886984288582790076879009..., reached at the single grid shift k = +10454. Hence the Erdős minimum overlap constant (C_1b on Tao's optimisation-constants table) is at most 0.380854886984288583.</p><p>Refines the 54,784-cell witness of Andrew Barisser (teorth/optimizationproblems pull request 759), which refines version 1.0.0 of this deposit, which refines the 6,848-cell witness of Lucas (Luke) Ivers (Zenodo 10.5281/zenodo.25130509, v7, MIT), QUANT\u00c6GIS and Corollary Labs (both MIT). Same shape and grid as its parent, not a new construction. Checked by two exact integer checkers included here (./check.sh). A Lean 4 proof is included (section 5); it is not registered with Palomar. Not refereed. Prepared with AI assistance (Claude, Anthropic); see README section 8. Version 1.2.0 replaces the version 1.1.0 witness (C <= 0.380854889671335288) with one that refines the 54,784-cell witness of Andrew Barisser.</p>",
-  "license": "mit",
-  "keywords": ["Erdős minimum overlap problem", "Erdős problem 36", "upper bound", "step function", "exact verification"],
-  "related_identifiers": [
-    {"identifier": "https://gist.github.com/barisser/1191bb913ef9d715a1ca25bb0e6edbf1/700e541", "relation": "isDerivedFrom", "resource_type": "dataset"},
-    {"identifier": "10.5281/zenodo.25130509", "relation": "isDerivedFrom", "resource_type": "software"},
-    {"identifier": "https://github.com/quantaegis-research/erdos-minimum-overlap/tree/97bf27abfaec021f64261efa9eeb62ecc5b39d09", "relation": "isDerivedFrom", "resource_type": "software"},
-    {"identifier": "https://github.com/corollarylabs/erdos-minimum-overlap-c5/tree/a23da98", "relation": "isDerivedFrom", "resource_type": "software"}
+  "creators": [
+    {
+      "name": "Ethan Nathaniel Lee"
+    }
   ],
-  "version": "1.2.0"
+  "description": "<p>An explicit step function f on [-1,1] (54,784 equal cells, heights q_i/D with D = 2^50, integral exactly 1) whose maximum overlap with 1 - f is exactly 6612304523663712963957364389854143/17361742620725829882898847100829696 = 0.380854886984108344415..., reached at the single grid shift k = -10945. Hence the Erdős minimum overlap constant (C_1b on Tao's optimisation-constants table) is at most 0.380854886984108345.</p><p>Refines the reflection mix of version 1.2.0 of this deposit proposed by GitHub user kantrarian (comment on teorth/optimizationproblems pull request 754; 0.380854886984272171), by 1.64e-13. The lineage runs through Andrew Barisser's 54,784-cell witness (gist barisser/1191bb91, MIT), version 1.0.0 of this deposit, Lucas (Luke) Ivers (Zenodo 10.5281/zenodo.25130509, v7, MIT), QUANTÆGIS and Corollary Labs (both MIT). Same shape and grid as its parent, not a new construction. Checked by two exact integer checkers included here (./check.sh). A Lean 4 proof is included; it is not registered with Palomar. Not refereed. Prepared with AI assistance (Claude, Anthropic); see README section 8. Version 1.3.0 replaces the version 1.2.0 witness (C <= 0.380854886984288583) and corrects a sign in the README's description of the shift (x = -2k/N).</p>",
+  "license": "mit",
+  "keywords": [
+    "Erdős minimum overlap problem",
+    "Erdős problem 36",
+    "upper bound",
+    "step function",
+    "exact verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/teorth/optimizationproblems/pull/754",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.25143416",
+      "relation": "isNewVersionOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://gist.github.com/barisser/1191bb913ef9d715a1ca25bb0e6edbf1/700e541",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.25130509",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/quantaegis-research/erdos-minimum-overlap/tree/97bf27abfaec021f64261efa9eeb62ecc5b39d09",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/corollarylabs/erdos-minimum-overlap-c5/tree/a23da98",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "version": "1.3.0"
 }
