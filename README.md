@@ -96,7 +96,7 @@ grid of the function it starts from and moves its heights slightly. It is a refi
 **Starting point.** `parent/witness.json` is the 54,784-cell witness of **Devin Wright (NIGHTFALL,
 [d3lefts](https://github.com/d3lefts))**, submitted as Tao's-table pull request #820: file
 `research/erdos-minimum-overlap/2026-12-14/best_54784.json` of
-[github.com/d3lefts/d3lefts at commit `4d1273ae`](https://github.com/d3lefts/d3lefts/tree/4d1273ae/research/erdos-minimum-overlap/2026-12-14),
+[github.com/d3lefts/d3lefts at commit `4d1273ae`](https://github.com/d3lefts/d3lefts/tree/4d1273ae170b561c7a73459dd86e2041c01b7570/research/erdos-minimum-overlap/2026-12-14),
 copied unchanged (SHA-256 `ace4ba078dd8f05d57b62a6217dd932149934cc3b957da03c01988e499d2db09`). Its value is
 0.380854886983904869. It refines version 1.3.0 of this repository (`parent/v1.3.0.json`) by changing heights
 on the same grid, and it is distributed with the MIT notice of this lineage.
@@ -159,7 +159,7 @@ the limit in Erdős's discrete problem (Haugland, arXiv:1609.08000).
 
 | File | Contents |
 |---|---|
-| `construction.json` | The witness `{"N", "D", "H"}`, with source and licence notes (SHA-256 `e3ca3c7153f74bb54e8d80f460ffa4fc51c8ff56dcb6a72890e59b68141e5593`) |
+| `construction.json` | The witness `{"N", "D", "H"}`, with source and licence notes (SHA-256 `e08de9c21d3a70b1721afd28af604740612be775727a1c06f329a5a249af432d`) |
 | `verify.py`, `verify_c.c` | The two exact checkers |
 | `check.sh` | The one-command check |
 | `EXPECTED` | The fraction, shift and decimal that `check.sh` expects |
