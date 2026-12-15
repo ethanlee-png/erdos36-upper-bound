@@ -188,7 +188,8 @@ the limit in Erdős's discrete problem (Haugland, arXiv:1609.08000).
 ## 9. Use of AI
 
 The search code, the runs, the checkers and this text were produced with AI assistance (Claude, Anthropic)
-under the author's direction. AUTHOR_CHECK_PENDING
+under the author's direction. The author ran `./check.sh` on an Apple Silicon Mac on
+14 December 2026 at 6:00 PM PT; all three steps passed.
 
 ## 10. Citation
 
