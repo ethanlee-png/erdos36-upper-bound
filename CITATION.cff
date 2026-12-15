@@ -1,12 +1,18 @@
-cff-version: 1.3.0
+cff-version: 1.4.0
 message: "If you use this witness, please cite this deposit and the witnesses it refines."
 type: software
-title: "An upper bound C <= 0.380854886984108345 for the Erdős minimum overlap constant"
+title: "An upper bound C <= 0.380854886983904862 for the Erdős minimum overlap constant"
 authors:
   - name: "Ethan Nathaniel Lee"
-version: 1.3.0
+version: 1.4.0
 license: MIT
 references:
+  - type: dataset
+    title: "A 54,784-cell upper bound for the Erdős minimum overlap constant (teorth/optimizationproblems pull request 820)"
+    authors:
+      - name: "Devin Wright (NIGHTFALL)"
+    url: "https://github.com/d3lefts/d3lefts/tree/4d1273ae/research/erdos-minimum-overlap/2026-12-14"
+    license: MIT
   - type: generic
     title: "Reflection mix of version 1.2.0 (comment on teorth/optimizationproblems pull request 754)"
     authors:

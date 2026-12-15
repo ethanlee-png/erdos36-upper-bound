@@ -25,7 +25,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
-construction.json is derived from parent/witness.json, the reflection mix of version 1.2.0 of this deposit
+construction.json is derived from parent/witness.json, the 54,784-cell witness of Devin Wright (NIGHTFALL,
+GitHub d3lefts; teorth/optimizationproblems pull request 820), which carries this MIT licence text and is derived
+from parent/v1.3.0.json (version 1.3.0 of this deposit, Zenodo 10.5281/zenodo.25204220).
+Version 1.3.0 is derived from parent/kantrarian-reflection-v1.2.0.json, the reflection mix of version 1.2.0 of this deposit
 proposed by GitHub user kantrarian in a comment on teorth/optimizationproblems pull request 754 (recomputed
 here from parent/v1.2.0.json). Version 1.2.0 is derived from parent/barisser2026-pr759.json (Andrew Barisser,
 gist barisser/1191bb913ef9d715a1ca25bb0e6edbf1 at revision 700e541, which carries this MIT licence text),
